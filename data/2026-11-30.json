@@ -1,0 +1,401 @@
+{
+ "date": "2026-11-30",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-11-30T01:42:25.094Z",
+  "finished": "2026-11-30T01:52:41.426Z",
+  "brands": "259/304",
+  "products": 4934,
+  "opened": 70,
+  "closed": 71,
+  "failures": 50
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4972,
+  "rates_open": 34161,
+  "deposit": 7065,
+  "lending": 27096
+ },
+ "moves": [
+  {
+   "brand": "Westpac",
+   "product": "Low Fee Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2099,
+   "now": 0.2399
+  },
+  {
+   "brand": "Westpac",
+   "product": "Low Fee Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "Bank of Melbourne",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Rainbow Vertigo Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "Westpac",
+   "product": "Low Rate Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "BankSA",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "Westpac",
+   "product": "Westpac Lite Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.099,
+   "now": 0.1199
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Westpac",
+   "product": "Low Rate Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1374,
+   "now": 0.1499
+  },
+  {
+   "brand": "Bank of Melbourne",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Rainbow Vertigo Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "BankSA",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.0395,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.04,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.0405,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.037,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.037,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0375,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.0375,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.038,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.038,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0654,
+   "now": 0.0644
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P11M",
+   "was": 0.041,
+   "now": 0.042
+  },
+  {
+   "brand": "Hume Bank",
+   "product": "Term Deposit 12M (Interest Paid Monthly)",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Hume Bank",
+   "product": "Farm Management Deposit 12M (Interest at Maturity)",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.055
+  },
+  {
+   "brand": "Hume Bank",
+   "product": "Term Deposit Online 12M (Interest at Maturity)",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.055
+  },
+  {
+   "brand": "Hume Bank",
+   "product": "Term Deposit 12M (Interest at Maturity)",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.055
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0649,
+   "now": 0.0639
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0624,
+   "now": 0.0634
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.057
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Rabobank",
+    "product": "High Interest Savings Account",
+    "rate": 0.064
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   }
+  ]
+ }
+}

@@ -1,157 +1,317 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-11-29T00:56:56.465Z",
-  "finished": "2026-11-29T01:09:17.996Z",
-  "brands": "255/304",
-  "products": 4820,
-  "opened": 14,
-  "closed": 14,
-  "failures": 54
+  "started": "2026-11-30T01:42:25.094Z",
+  "finished": "2026-11-30T01:52:41.426Z",
+  "brands": "259/304",
+  "products": 4934,
+  "opened": 70,
+  "closed": 71,
+  "failures": 50
  },
  "totals": {
   "brands": 309,
-  "products": 4978,
-  "rates_open": 34168,
-  "deposit": 7068,
-  "lending": 27100
+  "products": 4972,
+  "rates_open": 34161,
+  "deposit": 7065,
+  "lending": 27096
  },
  "moves": [
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
+   "brand": "Westpac",
+   "product": "Low Fee Card",
+   "kind": "lending",
    "term": null,
-   "was": 0.07825,
-   "now": 0.02025
+   "was": 0.2099,
+   "now": 0.2399
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
+   "brand": "Westpac",
+   "product": "Low Fee Card",
+   "kind": "lending",
    "term": null,
-   "was": 0.08825,
-   "now": 0.03025
+   "was": 0.2199,
+   "now": 0.2424
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
+   "brand": "Bank of Melbourne",
+   "product": "Vertigo",
+   "kind": "lending",
    "term": null,
-   "was": 0.07825,
-   "now": 0.02025
+   "was": 0.2199,
+   "now": 0.2424
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
+   "brand": "St.George Bank",
+   "product": "Vertigo",
+   "kind": "lending",
    "term": null,
-   "was": 0.09825,
-   "now": 0.04025
+   "was": 0.2199,
+   "now": 0.2424
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
+   "brand": "St.George Bank",
+   "product": "Rainbow Vertigo Card",
+   "kind": "lending",
    "term": null,
-   "was": 0.08825,
-   "now": 0.03025
+   "was": 0.2199,
+   "now": 0.2424
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
+   "brand": "Westpac",
+   "product": "Low Rate Card",
+   "kind": "lending",
    "term": null,
-   "was": 0.09825,
-   "now": 0.04025
+   "was": 0.2199,
+   "now": 0.2424
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Standard Term Deposit",
+   "brand": "BankSA",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.2199,
+   "now": 0.2424
+  },
+  {
+   "brand": "Westpac",
+   "product": "Westpac Lite Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.099,
+   "now": 0.1199
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P8M",
+   "was": 0.041,
+   "now": 0.054
+  },
+  {
+   "brand": "Westpac",
+   "product": "Low Rate Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1374,
+   "now": 0.1499
+  },
+  {
+   "brand": "Bank of Melbourne",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "St.George Bank",
+   "product": "Rainbow Vertigo Card",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "BankSA",
+   "product": "Vertigo",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.1499
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.0395,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.04,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.0405,
+   "now": 0.048
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.037,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.037,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0375,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.0375,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.038,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.038,
+   "now": 0.042
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.052,
+   "now": 0.054
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0654,
+   "now": 0.0644
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.053,
+   "now": 0.054
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P11M",
+   "was": 0.041,
+   "now": 0.042
+  },
+  {
+   "brand": "Hume Bank",
+   "product": "Term Deposit 12M (Interest Paid Monthly)",
    "kind": "deposit",
    "term": "P12M",
-   "was": 0.049,
-   "now": 0.053
+   "was": 0.053,
+   "now": 0.054
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Standard Term Deposit",
+   "brand": "Hume Bank",
+   "product": "Farm Management Deposit 12M (Interest at Maturity)",
    "kind": "deposit",
-   "term": "P6M",
-   "was": 0.047,
-   "now": 0.0505
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.055
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0664,
-   "now": 0.0674
+   "brand": "Hume Bank",
+   "product": "Term Deposit Online 12M (Interest at Maturity)",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.055
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0679,
-   "now": 0.0689
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0659,
-   "now": 0.0669
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0649,
-   "now": 0.0639
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0629,
-   "now": 0.0639
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0659,
-   "now": 0.0669
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0694,
-   "now": 0.0684
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0689,
-   "now": 0.0679
-  },
-  {
-   "brand": "Geelong Bank",
-   "product": "Twelve Month Term Deposit",
+   "brand": "Hume Bank",
+   "product": "Term Deposit 12M (Interest at Maturity)",
    "kind": "deposit",
    "term": "P12M",
    "was": 0.054,
@@ -159,7 +319,15 @@
   },
   {
    "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
    "kind": "lending",
    "term": null,
    "was": 0.0649,
@@ -167,115 +335,11 @@
   },
   {
    "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0649,
-   "now": 0.0659
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0629
-  },
-  {
-   "brand": "Geelong Bank",
-   "product": "Regular Income Plus for 12 months",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.053,
-   "now": 0.054
-  },
-  {
-   "brand": "MoveBank",
    "product": "Investor P&I No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0639,
-   "now": 0.0649
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0609,
-   "now": 0.0619
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0634,
-   "now": 0.0624
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0674,
-   "now": 0.0664
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0669,
-   "now": 0.0659
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0649
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0629
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0684,
-   "now": 0.0694
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0644,
-   "now": 0.0654
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0679,
-   "now": 0.0689
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0664,
-   "now": 0.0674
+   "was": 0.0624,
+   "now": 0.0634
   }
  ],
  "best": {
@@ -302,7 +366,7 @@
    },
    {
     "brand": "Southern Cross Credit Union",
-    "product": "TERM DEPOSIT",
+    "product": "BUSINESS TERM DEPOSIT",
     "rate": 0.057
    }
   ],
@@ -323,13 +387,13 @@
     "rate": 0.064
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    }
   ]
