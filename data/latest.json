@@ -1,345 +1,345 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-11-30T01:42:25.094Z",
-  "finished": "2026-11-30T01:52:41.426Z",
+  "started": "2026-12-01T09:10:20.218Z",
+  "finished": "2026-12-01T09:23:35.395Z",
   "brands": "259/304",
-  "products": 4934,
-  "opened": 70,
-  "closed": 71,
-  "failures": 50
+  "products": 4921,
+  "opened": 496,
+  "closed": 395,
+  "failures": 49
  },
  "totals": {
   "brands": 309,
-  "products": 4972,
-  "rates_open": 34161,
-  "deposit": 7065,
-  "lending": 27096
+  "products": 4959,
+  "rates_open": 34137,
+  "deposit": 7063,
+  "lending": 27074
  },
  "moves": [
   {
-   "brand": "Westpac",
-   "product": "Low Fee Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2099,
-   "now": 0.2399
-  },
-  {
-   "brand": "Westpac",
-   "product": "Low Fee Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "Bank of Melbourne",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "St.George Bank",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "St.George Bank",
-   "product": "Rainbow Vertigo Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "Westpac",
-   "product": "Low Rate Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "BankSA",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.2199,
-   "now": 0.2424
-  },
-  {
-   "brand": "Westpac",
-   "product": "Westpac Lite Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.099,
-   "now": 0.1199
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P8M",
-   "was": 0.041,
-   "now": 0.054
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P8M",
-   "was": 0.041,
-   "now": 0.054
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P8M",
-   "was": 0.041,
-   "now": 0.054
-  },
-  {
-   "brand": "Westpac",
-   "product": "Low Rate Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.1374,
-   "now": 0.1499
-  },
-  {
-   "brand": "Bank of Melbourne",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.1399,
-   "now": 0.1499
-  },
-  {
-   "brand": "St.George Bank",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.1399,
-   "now": 0.1499
-  },
-  {
-   "brand": "St.George Bank",
-   "product": "Rainbow Vertigo Card",
-   "kind": "lending",
-   "term": null,
-   "was": 0.1399,
-   "now": 0.1499
-  },
-  {
-   "brand": "BankSA",
-   "product": "Vertigo",
-   "kind": "lending",
-   "term": null,
-   "was": 0.1399,
-   "now": 0.1499
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P4M",
-   "was": 0.0395,
-   "now": 0.048
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P4M",
-   "was": 0.04,
-   "now": 0.048
-  },
-  {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P4M",
-   "was": 0.0405,
-   "now": 0.048
-  },
-  {
-   "brand": "Suncorp Bank",
+   "brand": "Credit Union SA",
    "product": "Term Deposit",
    "kind": "deposit",
    "term": "P5M",
-   "was": 0.037,
-   "now": 0.042
+   "was": 0.03,
+   "now": 0.0555
   },
   {
-   "brand": "Suncorp Bank",
+   "brand": "Credit Union SA",
    "product": "Term Deposit",
    "kind": "deposit",
-   "term": "P10M",
-   "was": 0.037,
-   "now": 0.042
+   "term": "P4M",
+   "was": 0.054,
+   "now": 0.03
   },
   {
-   "brand": "Suncorp Bank",
+   "brand": "Credit Union SA",
    "product": "Term Deposit",
    "kind": "deposit",
-   "term": "P10M",
-   "was": 0.0375,
-   "now": 0.042
+   "term": "P6M",
+   "was": 0.053,
+   "now": 0.03
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
+   "brand": "Firstmac",
+   "product": "Secured Asset Fixed Loan (Private Sale)",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.1534,
+   "now": 0.1314
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Secured Asset Fixed Loan (Dealer)",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.1534,
+   "now": 0.1314
+  },
+  {
+   "brand": "Police Bank",
+   "product": "Dynamo/Flex Account",
    "kind": "deposit",
-   "term": "P5M",
-   "was": 0.0375,
-   "now": 0.042
+   "term": null,
+   "was": 0.025,
+   "now": 0.046
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
+   "brand": "Border Bank",
+   "product": "Dynamo/Flex Account",
    "kind": "deposit",
-   "term": "P5M",
-   "was": 0.038,
-   "now": 0.042
+   "term": null,
+   "was": 0.025,
+   "now": 0.046
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P10M",
-   "was": 0.038,
-   "now": 0.042
+   "brand": "Bank of Queensland Limited",
+   "product": "BOQ Essential Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0807,
+   "now": 0.0653
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.052,
-   "now": 0.054
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.098,
+   "now": 0.1084
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.052,
-   "now": 0.054
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.098,
+   "now": 0.1084
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.052,
-   "now": 0.054
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P6Y",
+   "was": 0.098,
+   "now": 0.1084
   },
   {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
    "kind": "lending",
    "term": "P3Y",
-   "was": 0.0654,
-   "now": 0.0644
+   "was": 0.088,
+   "now": 0.0814
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P9M",
-   "was": 0.053,
-   "now": 0.054
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.088,
+   "now": 0.0814
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P9M",
-   "was": 0.053,
-   "now": 0.054
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.088,
+   "now": 0.0814
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P9M",
-   "was": 0.053,
-   "now": 0.054
+   "brand": "People First and Heritage Bank",
+   "product": "Visa Credit Card ",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1295,
+   "now": 0.1349
   },
   {
-   "brand": "Suncorp Bank",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P11M",
-   "was": 0.041,
-   "now": 0.042
+   "brand": "People First and Heritage Bank",
+   "product": "Visa Credit Card ",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1295,
+   "now": 0.1349
   },
   {
-   "brand": "Hume Bank",
-   "product": "Term Deposit 12M (Interest Paid Monthly)",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.053,
-   "now": 0.054
-  },
-  {
-   "brand": "Hume Bank",
-   "product": "Farm Management Deposit 12M (Interest at Maturity)",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.054,
-   "now": 0.055
-  },
-  {
-   "brand": "Hume Bank",
-   "product": "Term Deposit Online 12M (Interest at Maturity)",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.054,
-   "now": 0.055
-  },
-  {
-   "brand": "Hume Bank",
-   "product": "Term Deposit 12M (Interest at Maturity)",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.054,
-   "now": 0.055
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
+   "brand": "Police Credit Union Ltd",
+   "product": "1yr fixed Secured Commercial Term Loan",
    "kind": "lending",
    "term": "P1Y",
-   "was": 0.0664,
-   "now": 0.0674
+   "was": 0.068,
+   "now": 0.0724
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
+   "brand": "Police Credit Union Ltd",
+   "product": "1 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
    "kind": "lending",
-   "term": null,
+   "term": "P1Y",
+   "was": 0.0659,
+   "now": 0.0699
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "2 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0669,
+   "now": 0.0709
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "2 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0659,
+   "now": 0.0699
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "1 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
+   "kind": "lending",
+   "term": "P1Y",
    "was": 0.0649,
-   "now": 0.0639
+   "now": 0.0689
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "3 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0659,
+   "now": 0.0699
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "4 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0689,
+   "now": 0.0729
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "3 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0669,
+   "now": 0.0709
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "5 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0689,
+   "now": 0.0729
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "2yr fixed Secured Commercial Term Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0695,
+   "now": 0.0734
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P6Y",
+   "was": 0.088,
+   "now": 0.0914
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.088,
+   "now": 0.0914
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.088,
+   "now": 0.0914
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "2 Year Fixed Rate Home Loan 80% LVR IO - Investment",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0689,
+   "now": 0.0719
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "2 Year Fixed Rate Home Loan 90% LVR IO - Investment",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0689,
+   "now": 0.0719
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "1 Year Fixed Rate Home Loan 90% LVR IO - Investment",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0679,
+   "now": 0.0709
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "1 Year Fixed Rate Home Loan 80% LVR IO - Investment",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0679,
+   "now": 0.0709
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "3 Year Fixed Rate Home Loan 80% LVR IO - Investment",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0689,
+   "now": 0.0719
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04025,
+   "now": 0.04325
+  },
+  {
+   "brand": "Australian Mutual Bank LTD",
+   "product": "Your Way Fixed Rate Home Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0689,
+   "now": 0.0659
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.02025,
+   "now": 0.02325
   },
   {
    "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
+   "product": "Owner Occupier IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0624,
-   "now": 0.0634
+   "was": 0.0639,
+   "now": 0.0669
+  },
+  {
+   "brand": "Teachers Mutual Bank",
+   "product": "Your Way Fixed Rate Home Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0689,
+   "now": 0.0659
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03025,
+   "now": 0.03325
   }
  ],
  "best": {
@@ -365,8 +365,8 @@
     "rate": 0.0575
    },
    {
-    "brand": "Southern Cross Credit Union",
-    "product": "BUSINESS TERM DEPOSIT",
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
     "rate": 0.057
    }
   ],
