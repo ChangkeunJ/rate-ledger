@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-02",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-02T15:52:04.919Z",
+  "finished": "2026-12-02T16:03:46.446Z",
+  "brands": "257/304",
+  "products": 4796,
+  "opened": 343,
+  "closed": 334,
+  "failures": 51
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4960,
+  "rates_open": 34139,
+  "deposit": 7068,
+  "lending": 27071
+ },
+ "moves": [
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest Monthly",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.035,
+   "now": 0.054
+  },
+  {
+   "brand": "Heartland",
+   "product": "Term Deposit - Business",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.021,
+   "now": 0.04
+  },
+  {
+   "brand": "Heartland",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.021,
+   "now": 0.04
+  },
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest @ Maturity",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.036,
+   "now": 0.055
+  },
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest @ Maturity",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.036,
+   "now": 0.055
+  },
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest Monthly",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.035,
+   "now": 0.054
+  },
+  {
+   "brand": "Newcastle Permanent",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P196D - P225D",
+   "was": 0.036,
+   "now": 0.054
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Unsecured Personal Loan ",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.1454,
+   "now": 0.1299
+  },
+  {
+   "brand": "Bank of Queensland Limited",
+   "product": "BOQ Essential Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0653,
+   "now": 0.0807
+  },
+  {
+   "brand": "Heartland",
+   "product": "Broker Term Deposit",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.0255,
+   "now": 0.04
+  },
+  {
+   "brand": "Heartland",
+   "product": "Broker Term Deposit - Business",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.0255,
+   "now": 0.04
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "SAVINGS + BONUS",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.034,
+   "now": 0.0475
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Unsecured Student Personal Loan ",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.1174,
+   "now": 0.1299
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Personal Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0485,
+   "now": 0.056
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Business Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0495,
+   "now": 0.057
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "SMSF Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0485,
+   "now": 0.056
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0673
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0673
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0688
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0688
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "SAVINGS + BONUS",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05,
+   "now": 0.056
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0684
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0684
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0757,
+   "now": 0.0699
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Secured Personal Loan ",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.0954,
+   "now": 0.0899
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Secured Student Personal Loan ",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.0954,
+   "now": 0.0899
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Smart Start Access Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0325,
+   "now": 0.0375
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Bonus Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.035,
+   "now": 0.04
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Personal Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0565,
+   "now": 0.0515
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Bonus Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.035,
+   "now": 0.04
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0701
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0701
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0761,
+   "now": 0.0719
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0699
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0699
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0759,
+   "now": 0.0719
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Business Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0555,
+   "now": 0.0515
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "SMSF Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0555,
+   "now": 0.0515
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0759,
+   "now": 0.0719
+  },
+  {
+   "brand": "ING BANK (Australia) Ltd",
+   "product": "Business Term Deposit",
+   "kind": "deposit",
+   "term": "P2Y",
+   "was": 0.0545,
+   "now": 0.0505
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
+    "rate": 0.057
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Rabobank",
+    "product": "High Interest Savings Account",
+    "rate": 0.064
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   }
+  ]
+ }
+}

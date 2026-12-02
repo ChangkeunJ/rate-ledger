@@ -1,345 +1,345 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-02",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-01T09:10:20.218Z",
-  "finished": "2026-12-01T09:23:35.395Z",
-  "brands": "259/304",
-  "products": 4921,
-  "opened": 496,
-  "closed": 395,
-  "failures": 49
+  "started": "2026-12-02T15:52:04.919Z",
+  "finished": "2026-12-02T16:03:46.446Z",
+  "brands": "257/304",
+  "products": 4796,
+  "opened": 343,
+  "closed": 334,
+  "failures": 51
  },
  "totals": {
   "brands": 309,
-  "products": 4959,
-  "rates_open": 34137,
-  "deposit": 7063,
-  "lending": 27074
+  "products": 4960,
+  "rates_open": 34139,
+  "deposit": 7068,
+  "lending": 27071
  },
  "moves": [
   {
-   "brand": "Credit Union SA",
-   "product": "Term Deposit",
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest Monthly",
    "kind": "deposit",
-   "term": "P5M",
-   "was": 0.03,
-   "now": 0.0555
+   "term": "P7M",
+   "was": 0.035,
+   "now": 0.054
   },
   {
-   "brand": "Credit Union SA",
-   "product": "Term Deposit",
+   "brand": "Heartland",
+   "product": "Term Deposit - Business",
    "kind": "deposit",
-   "term": "P4M",
-   "was": 0.054,
-   "now": 0.03
+   "term": "P31D",
+   "was": 0.021,
+   "now": 0.04
   },
   {
-   "brand": "Credit Union SA",
+   "brand": "Heartland",
    "product": "Term Deposit",
    "kind": "deposit",
-   "term": "P6M",
-   "was": 0.053,
-   "now": 0.03
+   "term": "P31D",
+   "was": 0.021,
+   "now": 0.04
   },
   {
-   "brand": "Firstmac",
-   "product": "Secured Asset Fixed Loan (Private Sale)",
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest @ Maturity",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.036,
+   "now": 0.055
+  },
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest @ Maturity",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.036,
+   "now": 0.055
+  },
+  {
+   "brand": "Greater Bank",
+   "product": "Term Investment - Interest Monthly",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.035,
+   "now": 0.054
+  },
+  {
+   "brand": "Newcastle Permanent",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P196D - P225D",
+   "was": 0.036,
+   "now": 0.054
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Unsecured Personal Loan ",
    "kind": "lending",
-   "term": "P5Y",
-   "was": 0.1534,
-   "now": 0.1314
-  },
-  {
-   "brand": "Firstmac",
-   "product": "Secured Asset Fixed Loan (Dealer)",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.1534,
-   "now": 0.1314
-  },
-  {
-   "brand": "Police Bank",
-   "product": "Dynamo/Flex Account",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.025,
-   "now": 0.046
-  },
-  {
-   "brand": "Border Bank",
-   "product": "Dynamo/Flex Account",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.025,
-   "now": 0.046
+   "term": "P7Y",
+   "was": 0.1454,
+   "now": 0.1299
   },
   {
    "brand": "Bank of Queensland Limited",
    "product": "BOQ Essential Home Loan",
    "kind": "lending",
    "term": null,
-   "was": 0.0807,
-   "now": 0.0653
+   "was": 0.0653,
+   "now": 0.0807
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Consumer Loan",
+   "brand": "Heartland",
+   "product": "Broker Term Deposit",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.0255,
+   "now": 0.04
+  },
+  {
+   "brand": "Heartland",
+   "product": "Broker Term Deposit - Business",
+   "kind": "deposit",
+   "term": "P31D",
+   "was": 0.0255,
+   "now": 0.04
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "SAVINGS + BONUS",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.034,
+   "now": 0.0475
+  },
+  {
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Unsecured Student Personal Loan ",
    "kind": "lending",
    "term": "P7Y",
-   "was": 0.098,
-   "now": 0.1084
+   "was": 0.1174,
+   "now": 0.1299
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Consumer Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.098,
-   "now": 0.1084
+   "brand": "Judo Bank",
+   "product": "Personal Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0485,
+   "now": 0.056
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Consumer Loan",
-   "kind": "lending",
-   "term": "P6Y",
-   "was": 0.098,
-   "now": 0.1084
+   "brand": "Judo Bank",
+   "product": "Business Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0495,
+   "now": 0.057
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.088,
-   "now": 0.0814
+   "brand": "Judo Bank",
+   "product": "SMSF Term Deposits",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.0485,
+   "now": 0.056
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
-   "kind": "lending",
-   "term": "P4Y",
-   "was": 0.088,
-   "now": 0.0814
-  },
-  {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.088,
-   "now": 0.0814
-  },
-  {
-   "brand": "People First and Heritage Bank",
-   "product": "Visa Credit Card ",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
    "term": null,
-   "was": 0.1295,
-   "now": 0.1349
+   "was": 0.0744,
+   "now": 0.0673
   },
   {
-   "brand": "People First and Heritage Bank",
-   "product": "Visa Credit Card ",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
    "term": null,
-   "was": 0.1295,
-   "now": 0.1349
+   "was": 0.0744,
+   "now": 0.0673
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "1yr fixed Secured Commercial Term Loan",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
-   "term": "P1Y",
-   "was": 0.068,
-   "now": 0.0724
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0688
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "1 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0659,
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0688
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "SAVINGS + BONUS",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05,
+   "now": 0.056
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0684
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0744,
+   "now": 0.0684
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0757,
    "now": 0.0699
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "2 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0669,
-   "now": 0.0709
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "2 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0659,
-   "now": 0.0699
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "1 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0649,
-   "now": 0.0689
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "3 Year Fixed Rate Home Loan 90% LVR - Owner Occupied",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0659,
-   "now": 0.0699
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "4 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
-   "kind": "lending",
-   "term": "P4Y",
-   "was": 0.0689,
-   "now": 0.0729
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "3 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0669,
-   "now": 0.0709
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "5 Year Fixed Rate Home Loan 90% LVR P&I - Investment",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0689,
-   "now": 0.0729
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "2yr fixed Secured Commercial Term Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0695,
-   "now": 0.0734
-  },
-  {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
-   "kind": "lending",
-   "term": "P6Y",
-   "was": 0.088,
-   "now": 0.0914
-  },
-  {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Secured Personal Loan ",
    "kind": "lending",
    "term": "P7Y",
-   "was": 0.088,
-   "now": 0.0914
+   "was": 0.0954,
+   "now": 0.0899
   },
   {
-   "brand": "Polestar Finance",
-   "product": "Polestar Finance - Chattel Mortgage",
+   "brand": "Bendigo Bank",
+   "product": "Bendigo Secured Student Personal Loan ",
    "kind": "lending",
-   "term": "P2Y",
-   "was": 0.088,
-   "now": 0.0914
+   "term": "P7Y",
+   "was": 0.0954,
+   "now": 0.0899
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "2 Year Fixed Rate Home Loan 80% LVR IO - Investment",
+   "brand": "First Option Bank",
+   "product": "Smart Start Access Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0325,
+   "now": 0.0375
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Bonus Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.035,
+   "now": 0.04
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Personal Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0565,
+   "now": 0.0515
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Bonus Saver",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.035,
+   "now": 0.04
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0689,
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0701
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0749,
+   "now": 0.0701
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0761,
    "now": 0.0719
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "2 Year Fixed Rate Home Loan 90% LVR IO - Investment",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0689,
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0699
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0699
+  },
+  {
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0759,
    "now": 0.0719
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "1 Year Fixed Rate Home Loan 90% LVR IO - Investment",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0679,
-   "now": 0.0709
+   "brand": "Judo Bank",
+   "product": "Business Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0555,
+   "now": 0.0515
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "1 Year Fixed Rate Home Loan 80% LVR IO - Investment",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0679,
-   "now": 0.0709
+   "brand": "Judo Bank",
+   "product": "SMSF Term Deposits",
+   "kind": "deposit",
+   "term": "P10M",
+   "was": 0.0555,
+   "now": 0.0515
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "3 Year Fixed Rate Home Loan 80% LVR IO - Investment",
+   "brand": "AMP - My AMP",
+   "product": "Professional Package",
    "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0689,
+   "term": null,
+   "was": 0.0759,
    "now": 0.0719
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
+   "brand": "ING BANK (Australia) Ltd",
+   "product": "Business Term Deposit",
    "kind": "deposit",
-   "term": null,
-   "was": 0.04025,
-   "now": 0.04325
-  },
-  {
-   "brand": "Australian Mutual Bank LTD",
-   "product": "Your Way Fixed Rate Home Loan",
-   "kind": "lending",
    "term": "P2Y",
-   "was": 0.0689,
-   "now": 0.0659
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.02025,
-   "now": 0.02325
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0669
-  },
-  {
-   "brand": "Teachers Mutual Bank",
-   "product": "Your Way Fixed Rate Home Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0689,
-   "now": 0.0659
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.03025,
-   "now": 0.03325
+   "was": 0.0545,
+   "now": 0.0505
   }
  ],
  "best": {
@@ -387,13 +387,13 @@
     "rate": 0.064
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    }
   ]
