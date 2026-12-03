@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-03",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-03T20:21:58.797Z",
+  "finished": "2026-12-03T20:31:33.764Z",
+  "brands": "257/304",
+  "products": 4788,
+  "opened": 518,
+  "closed": 502,
+  "failures": 52
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4952,
+  "rates_open": 34135,
+  "deposit": 7059,
+  "lending": 27076
+ },
+ "moves": [
+  {
+   "brand": "loans.com.au",
+   "product": "Secured Fixed Car Loan (Dealer)",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.1629,
+   "now": 0.0749
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.02225,
+   "now": 0.03225
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03225,
+   "now": 0.04225
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03225,
+   "now": 0.04225
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.02225,
+   "now": 0.03225
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04225,
+   "now": 0.05225
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04225,
+   "now": 0.05225
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Porsche Financial Services",
+   "product": "Porsche Chattel Mortgage- Gauranteed Future Value",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0782,
+   "now": 0.084
+  },
+  {
+   "brand": "Porsche Financial Services",
+   "product": "Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0782,
+   "now": 0.084
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "iSavings Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.045,
+   "now": 0.05
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0674,
+   "now": 0.0639
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0679,
+   "now": 0.0644
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0674
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0659,
+   "now": 0.0624
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0735,
+   "now": 0.07
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0669,
+   "now": 0.0634
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0669,
+   "now": 0.0634
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0704,
+   "now": 0.0669
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0709,
+   "now": 0.0674
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "TERM DEPOSIT",
+    "rate": 0.057
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Rabobank",
+    "product": "High Interest Savings Account",
+    "rate": 0.064
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   }
+  ]
+ }
+}

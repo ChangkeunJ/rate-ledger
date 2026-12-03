@@ -1,345 +1,345 @@
 {
- "date": "2026-12-02",
+ "date": "2026-12-03",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-02T15:52:04.919Z",
-  "finished": "2026-12-02T16:03:46.446Z",
+  "started": "2026-12-03T20:21:58.797Z",
+  "finished": "2026-12-03T20:31:33.764Z",
   "brands": "257/304",
-  "products": 4796,
-  "opened": 343,
-  "closed": 334,
-  "failures": 51
+  "products": 4788,
+  "opened": 518,
+  "closed": 502,
+  "failures": 52
  },
  "totals": {
   "brands": 309,
-  "products": 4960,
-  "rates_open": 34139,
-  "deposit": 7068,
-  "lending": 27071
+  "products": 4952,
+  "rates_open": 34135,
+  "deposit": 7059,
+  "lending": 27076
  },
  "moves": [
   {
-   "brand": "Greater Bank",
-   "product": "Term Investment - Interest Monthly",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.035,
-   "now": 0.054
-  },
-  {
-   "brand": "Heartland",
-   "product": "Term Deposit - Business",
-   "kind": "deposit",
-   "term": "P31D",
-   "was": 0.021,
-   "now": 0.04
-  },
-  {
-   "brand": "Heartland",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P31D",
-   "was": 0.021,
-   "now": 0.04
-  },
-  {
-   "brand": "Greater Bank",
-   "product": "Term Investment - Interest @ Maturity",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.036,
-   "now": 0.055
-  },
-  {
-   "brand": "Greater Bank",
-   "product": "Term Investment - Interest @ Maturity",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.036,
-   "now": 0.055
-  },
-  {
-   "brand": "Greater Bank",
-   "product": "Term Investment - Interest Monthly",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.035,
-   "now": 0.054
-  },
-  {
-   "brand": "Newcastle Permanent",
-   "product": "Term Deposit",
-   "kind": "deposit",
-   "term": "P196D - P225D",
-   "was": 0.036,
-   "now": 0.054
-  },
-  {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Unsecured Personal Loan ",
+   "brand": "loans.com.au",
+   "product": "Secured Fixed Car Loan (Dealer)",
    "kind": "lending",
    "term": "P7Y",
-   "was": 0.1454,
-   "now": 0.1299
+   "was": 0.1629,
+   "now": 0.0749
   },
   {
-   "brand": "Bank of Queensland Limited",
-   "product": "BOQ Essential Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0653,
-   "now": 0.0807
-  },
-  {
-   "brand": "Heartland",
-   "product": "Broker Term Deposit",
-   "kind": "deposit",
-   "term": "P31D",
-   "was": 0.0255,
-   "now": 0.04
-  },
-  {
-   "brand": "Heartland",
-   "product": "Broker Term Deposit - Business",
-   "kind": "deposit",
-   "term": "P31D",
-   "was": 0.0255,
-   "now": 0.04
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "SAVINGS + BONUS",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.034,
-   "now": 0.0475
+   "was": 0.02225,
+   "now": 0.03225
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Unsecured Student Personal Loan ",
-   "kind": "lending",
-   "term": "P7Y",
-   "was": 0.1174,
-   "now": 0.1299
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Personal Term Deposits",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.0485,
-   "now": 0.056
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Business Term Deposits",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.0495,
-   "now": 0.057
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "SMSF Term Deposits",
-   "kind": "deposit",
-   "term": "P7M",
-   "was": 0.0485,
-   "now": 0.056
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0744,
-   "now": 0.0673
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0744,
-   "now": 0.0673
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0749,
-   "now": 0.0688
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0749,
-   "now": 0.0688
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "SAVINGS + BONUS",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.05,
-   "now": 0.056
+   "was": 0.03225,
+   "now": 0.04225
   },
   {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0744,
-   "now": 0.0684
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0744,
-   "now": 0.0684
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0757,
-   "now": 0.0699
-  },
-  {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Secured Personal Loan ",
-   "kind": "lending",
-   "term": "P7Y",
-   "was": 0.0954,
-   "now": 0.0899
-  },
-  {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Secured Student Personal Loan ",
-   "kind": "lending",
-   "term": "P7Y",
-   "was": 0.0954,
-   "now": 0.0899
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "Smart Start Access Saver",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.0325,
-   "now": 0.0375
+   "was": 0.03225,
+   "now": 0.04225
   },
   {
-   "brand": "First Option Bank",
-   "product": "Bonus Saver",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.035,
-   "now": 0.04
+   "was": 0.02225,
+   "now": 0.03225
   },
   {
-   "brand": "Judo Bank",
-   "product": "Personal Term Deposits",
-   "kind": "deposit",
-   "term": "P10M",
-   "was": 0.0565,
-   "now": 0.0515
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "Bonus Saver",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.035,
-   "now": 0.04
+   "was": 0.04225,
+   "now": 0.05225
   },
   {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0749,
-   "now": 0.0701
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0749,
-   "now": 0.0701
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0761,
-   "now": 0.0719
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0739,
-   "now": 0.0699
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0739,
-   "now": 0.0699
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0759,
-   "now": 0.0719
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Business Term Deposits",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
-   "term": "P10M",
-   "was": 0.0555,
-   "now": 0.0515
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "SMSF Term Deposits",
-   "kind": "deposit",
-   "term": "P10M",
-   "was": 0.0555,
-   "now": 0.0515
-  },
-  {
-   "brand": "AMP - My AMP",
-   "product": "Professional Package",
-   "kind": "lending",
    "term": null,
-   "was": 0.0759,
-   "now": 0.0719
+   "was": 0.04225,
+   "now": 0.05225
   },
   {
-   "brand": "ING BANK (Australia) Ltd",
-   "product": "Business Term Deposit",
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
    "kind": "deposit",
-   "term": "P2Y",
-   "was": 0.0545,
-   "now": 0.0505
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": " Fixed Term Deposit: Business",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.045,
+   "now": 0.0535
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Arab Bank Australia Limited",
+   "product": "Fixed Term Deposit - Personal",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.04,
+   "now": 0.0485
+  },
+  {
+   "brand": "Porsche Financial Services",
+   "product": "Porsche Chattel Mortgage- Gauranteed Future Value",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0782,
+   "now": 0.084
+  },
+  {
+   "brand": "Porsche Financial Services",
+   "product": "Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0782,
+   "now": 0.084
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "iSavings Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.045,
+   "now": 0.05
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0674,
+   "now": 0.0639
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0679,
+   "now": 0.0644
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0674
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0659,
+   "now": 0.0624
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0735,
+   "now": 0.07
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0669,
+   "now": 0.0634
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0664,
+   "now": 0.0629
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0669,
+   "now": 0.0634
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0699,
+   "now": 0.0664
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0704,
+   "now": 0.0669
+  },
+  {
+   "brand": "Macquarie Bank Limited",
+   "product": "Macquarie Basic Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0709,
+   "now": 0.0674
   }
  ],
  "best": {
@@ -365,8 +365,8 @@
     "rate": 0.0575
    },
    {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Term Deposit",
+    "brand": "Southern Cross Credit Union",
+    "product": "TERM DEPOSIT",
     "rate": 0.057
    }
   ],
