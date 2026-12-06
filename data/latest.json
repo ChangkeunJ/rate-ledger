@@ -1,24 +1,24 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-05T02:09:58.057Z",
-  "finished": "2026-12-05T02:21:10.421Z",
+  "started": "2026-12-06T01:21:20.833Z",
+  "finished": "2026-12-06T01:32:44.394Z",
   "brands": "259/304",
-  "products": 4914,
-  "opened": 64,
-  "closed": 57,
-  "failures": 49
+  "products": 4912,
+  "opened": 18,
+  "closed": 17,
+  "failures": 51
  },
  "totals": {
   "brands": 309,
-  "products": 4952,
-  "rates_open": 34138,
-  "deposit": 7060,
-  "lending": 27078
+  "products": 4950,
+  "rates_open": 34123,
+  "deposit": 7061,
+  "lending": 27062
  },
  "moves": [
   {
@@ -47,22 +47,6 @@
   },
   {
    "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.03225,
-   "now": 0.01725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.04225,
-   "now": 0.02725
-  },
-  {
-   "brand": "CommBank",
    "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
@@ -78,12 +62,20 @@
    "now": 0.03725
   },
   {
-   "brand": "Easy Street",
-   "product": "2 YEAR FIXED HOME LOAN - INVESTMENT (Interest Only)",
-   "kind": "lending",
-   "term": "P24M",
-   "was": 0.0704,
-   "now": 0.0649
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03225,
+   "now": 0.01725
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04225,
+   "now": 0.02725
   },
   {
    "brand": "Easy Street",
@@ -100,6 +92,14 @@
    "term": "P24M",
    "was": 0.0674,
    "now": 0.0619
+  },
+  {
+   "brand": "Easy Street",
+   "product": "2 YEAR FIXED HOME LOAN - INVESTMENT (Interest Only)",
+   "kind": "lending",
+   "term": "P24M",
+   "was": 0.0704,
+   "now": 0.0649
   },
   {
    "brand": "Geelong Bank",
@@ -162,6 +162,22 @@
    "product": "BUSINESS CASH HUB",
    "kind": "deposit",
    "term": null,
+   "was": 0.01,
+   "now": 0.0075
+  },
+  {
+   "brand": "Bank of us",
+   "product": "Flexidiscount Home Guarantee Scheme Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0644,
+   "now": 0.0669
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "BUSINESS CASH HUB",
+   "kind": "deposit",
+   "term": null,
    "was": 0.0075,
    "now": 0.01
   },
@@ -184,14 +200,6 @@
   {
    "brand": "Bank of us",
    "product": "Flexidiscount Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0644,
-   "now": 0.0669
-  },
-  {
-   "brand": "Bank of us",
-   "product": "Flexidiscount Home Guarantee Scheme Home Loan",
    "kind": "lending",
    "term": null,
    "was": 0.0644,
@@ -234,16 +242,16 @@
    "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
    "kind": "lending",
    "term": "P3Y",
-   "was": 0.0637,
-   "now": 0.0614
+   "was": 0.0662,
+   "now": 0.0639
   },
   {
    "brand": "Regional Australia Bank",
    "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
    "kind": "lending",
    "term": "P3Y",
-   "was": 0.0662,
-   "now": 0.0639
+   "was": 0.0637,
+   "now": 0.0614
   },
   {
    "brand": "Defence Bank",
@@ -306,6 +314,14 @@
    "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
    "kind": "lending",
    "term": "P3Y",
+   "was": 0.0641,
+   "now": 0.0629
+  },
+  {
+   "brand": "Regional Australia Bank",
+   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
+   "kind": "lending",
+   "term": "P3Y",
    "was": 0.0666,
    "now": 0.0654
   },
@@ -318,28 +334,12 @@
    "now": 0.0629
   },
   {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0641,
-   "now": 0.0629
-  },
-  {
    "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0629,
-   "now": 0.0639
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Investor) ",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0657,
-   "now": 0.0647
+   "was": 0.0689,
+   "now": 0.0679
   }
  ],
  "best": {
@@ -365,8 +365,8 @@
     "rate": 0.0575
    },
    {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Term Deposit",
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
     "rate": 0.057
    }
   ],
@@ -387,13 +387,13 @@
     "rate": 0.064
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    }
   ]
