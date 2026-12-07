@@ -1,0 +1,329 @@
+{
+ "date": "2026-12-07",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-07T01:37:22.762Z",
+  "finished": "2026-12-07T01:50:47.136Z",
+  "brands": "259/304",
+  "products": 4914,
+  "opened": 49,
+  "closed": 34,
+  "failures": 49
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4952,
+  "rates_open": 34138,
+  "deposit": 7060,
+  "lending": 27078
+ },
+ "moves": [
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04,
+   "now": 0.0425
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I1 Cheque A Month",
+   "kind": "deposit",
+   "term": "P1M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I3 FTD 3 Months",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.032,
+   "now": 0.0345
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I3 FTD 3 Months",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I5 FTD 6 Months",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0435,
+   "now": 0.046
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I5 FTD 6 Months",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.046,
+   "now": 0.0485
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I12 FTD 12 Months",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I12 FTD 12 Months",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L26 Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0694
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L6 Investment Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0694
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L5 Mortgage Insured Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0634,
+   "now": 0.0659
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S5 High Interest",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.035,
+   "now": 0.0375
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S8 Savings Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.025,
+   "now": 0.0275
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S20 Retiree Access",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.025,
+   "now": 0.0275
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "BUSINESS CASH HUB",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0075,
+   "now": 0.01
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S20 Retiree Access",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0185,
+   "now": 0.02
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0245,
+   "now": 0.026
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S8 Savings Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.0185,
+   "now": 0.02
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0659,
+   "now": 0.0649
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0679,
+   "now": 0.0689
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0709
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0684,
+   "now": 0.0694
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0679,
+   "now": 0.0669
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0634,
+   "now": 0.0644
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0644,
+   "now": 0.0634
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L25 Firefighter Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.018,
+   "now": 0.019
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0649,
+   "now": 0.0659
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.057
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Rabobank",
+    "product": "High Interest Savings Account",
+    "rate": 0.064
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   }
+  ]
+ }
+}

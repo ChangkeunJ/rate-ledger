@@ -1,177 +1,137 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-06T01:21:20.833Z",
-  "finished": "2026-12-06T01:32:44.394Z",
+  "started": "2026-12-07T01:37:22.762Z",
+  "finished": "2026-12-07T01:50:47.136Z",
   "brands": "259/304",
-  "products": 4912,
-  "opened": 18,
-  "closed": 17,
-  "failures": 51
+  "products": 4914,
+  "opened": 49,
+  "closed": 34,
+  "failures": 49
  },
  "totals": {
   "brands": 309,
-  "products": 4950,
-  "rates_open": 34123,
-  "deposit": 7061,
-  "lending": 27062
+  "products": 4952,
+  "rates_open": 34138,
+  "deposit": 7060,
+  "lending": 27078
  },
  "moves": [
   {
-   "brand": "Omoda Jaecoo Financial Services",
-   "product": "Jaecoo J7 SHS 0.08% Comparison Rate Offer",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0187,
-   "now": 0.0007
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
    "kind": "deposit",
    "term": null,
-   "was": 0.05225,
-   "now": 0.03725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.04225,
-   "now": 0.02725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.03225,
-   "now": 0.01725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.05225,
-   "now": 0.03725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.03225,
-   "now": 0.01725
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.04225,
-   "now": 0.02725
-  },
-  {
-   "brand": "Easy Street",
-   "product": "2 YEAR FIXED HOME LOAN - OWNER-OCCUPIED (Principal and Interest)",
-   "kind": "lending",
-   "term": "P24M",
-   "was": 0.0674,
-   "now": 0.0619
-  },
-  {
-   "brand": "Easy Street",
-   "product": "2 YEAR FIXED HOME LOAN - INVESTMENT (Principal and Interest)",
-   "kind": "lending",
-   "term": "P24M",
-   "was": 0.0674,
-   "now": 0.0619
-  },
-  {
-   "brand": "Easy Street",
-   "product": "2 YEAR FIXED HOME LOAN - INVESTMENT (Interest Only)",
-   "kind": "lending",
-   "term": "P24M",
-   "was": 0.0704,
-   "now": 0.0649
-  },
-  {
-   "brand": "Geelong Bank",
-   "product": "Affinity Savers",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.0435,
-   "now": 0.0485
-  },
-  {
-   "brand": "Geelong Bank",
-   "product": "Christmas Club Account",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.0375,
+   "was": 0.04,
    "now": 0.0425
   },
   {
-   "brand": "Darling Downs Bank",
-   "product": "BILL RATE",
+   "brand": "Fire Service Credit Union",
+   "product": "I1 Cheque A Month",
+   "kind": "deposit",
+   "term": "P1M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I3 FTD 3 Months",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.032,
+   "now": 0.0345
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I3 FTD 3 Months",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I5 FTD 6 Months",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0435,
+   "now": 0.046
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I5 FTD 6 Months",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.046,
+   "now": 0.0485
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I12 FTD 12 Months",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "I12 FTD 12 Months",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.045,
+   "now": 0.0475
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L26 Home Loan",
    "kind": "lending",
    "term": null,
-   "was": 0.0795,
-   "now": 0.0839
+   "was": 0.0669,
+   "now": 0.0694
   },
   {
-   "brand": "Darling Downs Bank",
-   "product": "BILL RATE",
+   "brand": "Fire Service Credit Union",
+   "product": "L6 Investment Loan",
    "kind": "lending",
    "term": null,
-   "was": 0.0795,
-   "now": 0.0839
+   "was": 0.0669,
+   "now": 0.0694
   },
   {
-   "brand": "Darling Downs Bank",
-   "product": "BILL RATE",
+   "brand": "Fire Service Credit Union",
+   "product": "L5 Mortgage Insured Home Loan",
    "kind": "lending",
    "term": null,
-   "was": 0.0825,
-   "now": 0.0863
+   "was": 0.0634,
+   "now": 0.0659
   },
   {
-   "brand": "Westpac",
-   "product": "Unsecured Personal Loan",
-   "kind": "lending",
-   "term": "P84M",
-   "was": 0.0729,
-   "now": 0.0699
-  },
-  {
-   "brand": "Westpac",
-   "product": "Variable Unsecured Personal Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0729,
-   "now": 0.0699
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "BUSINESS CASH HUB",
+   "brand": "Fire Service Credit Union",
+   "product": "S5 High Interest",
    "kind": "deposit",
    "term": null,
-   "was": 0.01,
-   "now": 0.0075
+   "was": 0.035,
+   "now": 0.0375
   },
   {
-   "brand": "Bank of us",
-   "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-   "kind": "lending",
+   "brand": "Fire Service Credit Union",
+   "product": "S8 Savings Account",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0644,
-   "now": 0.0669
+   "was": 0.025,
+   "now": 0.0275
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "S20 Retiree Access",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.025,
+   "now": 0.0275
   },
   {
    "brand": "First Option Bank",
@@ -182,164 +142,132 @@
    "now": 0.01
   },
   {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0641,
-   "now": 0.0616
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0666,
-   "now": 0.0641
-  },
-  {
-   "brand": "Bank of us",
-   "product": "Flexidiscount Home Loan",
-   "kind": "lending",
+   "brand": "Fire Service Credit Union",
+   "product": "S20 Retiree Access",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0644,
-   "now": 0.0669
+   "was": 0.0185,
+   "now": 0.02
   },
   {
-   "brand": "Bank of us",
-   "product": "Flexidiscount Home Guarantee Scheme Home Loan",
-   "kind": "lending",
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0644,
-   "now": 0.0669
+   "was": 0.0245,
+   "now": 0.026
   },
   {
-   "brand": "Bank of us",
-   "product": "TOPLINE HOME LOAN",
-   "kind": "lending",
+   "brand": "Fire Service Credit Union",
+   "product": "S8 Savings Account",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0649,
-   "now": 0.0674
+   "was": 0.0185,
+   "now": 0.02
   },
   {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
    "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0735,
-   "now": 0.0711
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.071,
-   "now": 0.0686
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0662,
-   "now": 0.0639
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0637,
-   "now": 0.0614
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials Fixed",
-   "kind": "lending",
-   "term": "P4Y",
-   "was": 0.0654,
-   "now": 0.0677
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0765,
-   "now": 0.0745
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.079,
-   "now": 0.077
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Investor) ",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0651,
-   "now": 0.0632
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Investor) ",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0651,
-   "now": 0.0632
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Investor) ",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0657,
-   "now": 0.0642
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Investor) ",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0657,
-   "now": 0.0642
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0641,
-   "now": 0.0629
-  },
-  {
-   "brand": "Regional Australia Bank",
-   "product": "Regional Australia Bank Home Loan (Fixed Owner Occupied)",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0666,
-   "now": 0.0654
-  },
-  {
-   "brand": "Summerland Bank",
-   "product": "Fixed Rate Loan",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0641,
-   "now": 0.0629
+   "term": "P2Y",
+   "was": 0.0659,
+   "now": 0.0649
   },
   {
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0689,
-   "now": 0.0679
+   "was": 0.0679,
+   "now": 0.0689
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0709
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0684,
+   "now": 0.0694
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0679,
+   "now": 0.0669
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0634,
+   "now": 0.0644
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0644,
+   "now": 0.0634
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "Fire Service Credit Union",
+   "product": "L25 Firefighter Package",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "Police Credit Union Ltd",
+   "product": "Master Club Account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.018,
+   "now": 0.019
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0649,
+   "now": 0.0659
   }
  ],
  "best": {
@@ -387,13 +315,13 @@
     "rate": 0.064
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    }
   ]
