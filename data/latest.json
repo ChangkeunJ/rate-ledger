@@ -1,273 +1,345 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-07T01:37:22.762Z",
-  "finished": "2026-12-07T01:50:47.136Z",
-  "brands": "259/304",
-  "products": 4914,
-  "opened": 49,
-  "closed": 34,
-  "failures": 49
+  "started": "2026-12-08T06:36:24.571Z",
+  "finished": "2026-12-08T06:47:43.706Z",
+  "brands": "258/304",
+  "products": 4890,
+  "opened": 353,
+  "closed": 337,
+  "failures": 51
  },
  "totals": {
   "brands": 309,
-  "products": 4952,
-  "rates_open": 34138,
-  "deposit": 7060,
-  "lending": 27078
+  "products": 4965,
+  "rates_open": 34154,
+  "deposit": 7061,
+  "lending": 27093
  },
  "moves": [
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "Master Club Account",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.04,
-   "now": 0.0425
+   "was": 0.03725,
+   "now": 0.05225
   },
   {
-   "brand": "Fire Service Credit Union",
-   "product": "I1 Cheque A Month",
-   "kind": "deposit",
-   "term": "P1M",
-   "was": 0.045,
-   "now": 0.0475
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I3 FTD 3 Months",
-   "kind": "deposit",
-   "term": "P3M",
-   "was": 0.032,
-   "now": 0.0345
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I3 FTD 3 Months",
-   "kind": "deposit",
-   "term": "P3M",
-   "was": 0.045,
-   "now": 0.0475
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I5 FTD 6 Months",
-   "kind": "deposit",
-   "term": "P6M",
-   "was": 0.0435,
-   "now": 0.046
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I5 FTD 6 Months",
-   "kind": "deposit",
-   "term": "P6M",
-   "was": 0.046,
-   "now": 0.0485
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I12 FTD 12 Months",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.045,
-   "now": 0.0475
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "I12 FTD 12 Months",
-   "kind": "deposit",
-   "term": "P12M",
-   "was": 0.045,
-   "now": 0.0475
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "L26 Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0669,
-   "now": 0.0694
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "L6 Investment Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0669,
-   "now": 0.0694
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "L5 Mortgage Insured Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0634,
-   "now": 0.0659
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "S5 High Interest",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.035,
-   "now": 0.0375
+   "was": 0.01725,
+   "now": 0.03225
   },
   {
-   "brand": "Fire Service Credit Union",
-   "product": "S8 Savings Account",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.025,
-   "now": 0.0275
+   "was": 0.01725,
+   "now": 0.03225
   },
   {
-   "brand": "Fire Service Credit Union",
-   "product": "S20 Retiree Access",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.025,
-   "now": 0.0275
+   "was": 0.02725,
+   "now": 0.04225
   },
   {
-   "brand": "First Option Bank",
-   "product": "BUSINESS CASH HUB",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.0075,
-   "now": 0.01
+   "was": 0.02725,
+   "now": 0.04225
   },
   {
-   "brand": "Fire Service Credit Union",
-   "product": "S20 Retiree Access",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.0185,
-   "now": 0.02
+   "was": 0.03725,
+   "now": 0.05225
   },
   {
-   "brand": "Police Credit Union Ltd",
-   "product": "Master Club Account",
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
    "kind": "deposit",
-   "term": null,
-   "was": 0.0245,
-   "now": 0.026
+   "term": "P122D",
+   "was": 0.054,
+   "now": 0.0395
   },
   {
-   "brand": "Fire Service Credit Union",
-   "product": "S8 Savings Account",
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
    "kind": "deposit",
-   "term": null,
-   "was": 0.0185,
-   "now": 0.02
+   "term": "P4M",
+   "was": 0.054,
+   "now": 0.0395
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0659,
-   "now": 0.0649
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.054,
+   "now": 0.04
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0679,
-   "now": 0.0689
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P122D",
+   "was": 0.054,
+   "now": 0.04
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
    "kind": "lending",
    "term": "P5Y",
-   "was": 0.0699,
-   "now": 0.0709
+   "was": 0.0844,
+   "now": 0.0789
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
    "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0684,
-   "now": 0.0694
+   "term": "P4Y",
+   "was": 0.0794,
+   "now": 0.0739
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0679,
-   "now": 0.0669
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
    "kind": "lending",
    "term": "P5Y",
-   "was": 0.0674,
-   "now": 0.0664
+   "was": 0.0824,
+   "now": 0.0769
   },
   {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
    "kind": "lending",
-   "term": null,
-   "was": 0.0669,
-   "now": 0.0659
+   "term": "P5Y",
+   "was": 0.0794,
+   "now": 0.0739
   },
   {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0804,
+   "now": 0.0749
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0844,
+   "now": 0.0789
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0854,
+   "now": 0.0799
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0834,
+   "now": 0.0779
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0834,
+   "now": 0.0779
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0814,
+   "now": 0.0759
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0804,
+   "now": 0.0749
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0784,
+   "now": 0.0729
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0784,
+   "now": 0.0729
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0854,
+   "now": 0.0799
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0814,
+   "now": 0.0759
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0824,
+   "now": 0.0769
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0764,
+   "now": 0.0714
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0784,
+   "now": 0.0734
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0824,
+   "now": 0.0774
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0794,
+   "now": 0.0744
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0774,
+   "now": 0.0724
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0814,
+   "now": 0.0764
+  },
+  {
+   "brand": "loans.com.au",
+   "product": "Fixed Bold Alt Doc Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0754,
+   "now": 0.0704
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0804,
+   "now": 0.0754
+  },
+  {
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
    "kind": "lending",
    "term": "P2Y",
-   "was": 0.0634,
-   "now": 0.0644
+   "was": 0.0764,
+   "now": 0.0724
   },
   {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
+   "brand": "Firstmac",
+   "product": "Alt Doc Plus Fixed Home Loan",
    "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0644,
-   "now": 0.0634
+   "term": "P2Y",
+   "was": 0.0804,
+   "now": 0.0764
   },
   {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0649,
-   "now": 0.0659
-  },
-  {
-   "brand": "Fire Service Credit Union",
-   "product": "L25 Firefighter Package",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0649,
-   "now": 0.0659
-  },
-  {
-   "brand": "Police Credit Union Ltd",
-   "product": "Master Club Account",
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
    "kind": "deposit",
-   "term": null,
-   "was": 0.018,
-   "now": 0.019
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.055
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0649,
-   "now": 0.0659
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.055
+  },
+  {
+   "brand": "BankVic",
+   "product": "Term Deposit 7 Months",
+   "kind": "deposit",
+   "term": "P7M",
+   "was": 0.047,
+   "now": 0.051
+  },
+  {
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P183D",
+   "was": 0.051,
+   "now": 0.055
   }
  ],
  "best": {
@@ -293,8 +365,8 @@
     "rate": 0.0575
    },
    {
-    "brand": "Southern Cross Credit Union",
-    "product": "BUSINESS TERM DEPOSIT",
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
     "rate": 0.057
    }
   ],
@@ -315,13 +387,13 @@
     "rate": 0.064
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    }
   ]
