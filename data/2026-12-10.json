@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-10",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-10T08:40:14.121Z",
+  "finished": "2026-12-10T08:49:59.305Z",
+  "brands": "256/304",
+  "products": 4707,
+  "opened": 260,
+  "closed": 203,
+  "failures": 49
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4982,
+  "rates_open": 34211,
+  "deposit": 7074,
+  "lending": 27137
+ },
+ "moves": [
+  {
+   "brand": "Rabobank",
+   "product": "High Interest Savings Account",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.064,
+   "now": 0.021
+  },
+  {
+   "brand": "Rabobank",
+   "product": "High Interest Savings Account (SMSF)",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.059,
+   "now": 0.0215
+  },
+  {
+   "brand": "Rabobank",
+   "product": "High Interest Savings Account (Trust)",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.058,
+   "now": 0.021
+  },
+  {
+   "brand": "Rabobank",
+   "product": "High Interest Savings Account (Business)",
+   "kind": "deposit",
+   "term": "P4M",
+   "was": 0.058,
+   "now": 0.021
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Personal Loan",
+   "kind": "lending",
+   "term": "P84M",
+   "was": 0.22,
+   "now": 0.2399
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05525,
+   "now": 0.04625
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05525,
+   "now": 0.04625
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04525,
+   "now": 0.03625
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03525,
+   "now": 0.02625
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04525,
+   "now": 0.03625
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03525,
+   "now": 0.02625
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P1Y",
+   "was": 0.052,
+   "now": 0.0585
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P1Y",
+   "was": 0.0508,
+   "now": 0.057
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.051,
+   "now": 0.045
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.051,
+   "now": 0.045
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Personal Loan",
+   "kind": "lending",
+   "term": "P84M",
+   "was": 0.075,
+   "now": 0.0699
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Personal Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.075,
+   "now": 0.0699
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.055
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.04,
+   "now": 0.045
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.04,
+   "now": 0.045
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.04,
+   "now": 0.045
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.055
+  },
+  {
+   "brand": "People First and Heritage Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.04,
+   "now": 0.045
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 2 year fixed LVR >80%  <90%",
+   "kind": "lending",
+   "term": "P24M",
+   "was": 0.0764,
+   "now": 0.0719
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 5 year fixed IO LVR>80%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.079,
+   "now": 0.0745
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 4 year fixed LVR >90%",
+   "kind": "lending",
+   "term": "P48M",
+   "was": 0.0775,
+   "now": 0.073
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 5 year fixed IO LVR<80%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0734,
+   "now": 0.0689
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 3 year fixed LVR <80%",
+   "kind": "lending",
+   "term": "P36M",
+   "was": 0.0714,
+   "now": 0.0669
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 4 year fixed IO LVR<80%",
+   "kind": "lending",
+   "term": "P48M",
+   "was": 0.0734,
+   "now": 0.0689
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 3 year fixed LVR  <80%",
+   "kind": "lending",
+   "term": "P36M",
+   "was": 0.0704,
+   "now": 0.0659
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 2 year fixed LVR <80%",
+   "kind": "lending",
+   "term": "P24M",
+   "was": 0.0719,
+   "now": 0.0674
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 2 year fixed IO LVR<80%",
+   "kind": "lending",
+   "term": "P24M",
+   "was": 0.0724,
+   "now": 0.0679
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 5 year fixed IO LVR<80%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0724,
+   "now": 0.0679
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 5 year fixed LVR <80%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0719,
+   "now": 0.0674
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 4 year fixed IO LVR>80%",
+   "kind": "lending",
+   "term": "P48M",
+   "was": 0.078,
+   "now": 0.0735
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 4 year fixed IO LVR>80%",
+   "kind": "lending",
+   "term": "P48M",
+   "was": 0.079,
+   "now": 0.0745
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 5 year fixed LVR  <80%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0709,
+   "now": 0.0664
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 5 year fixed LVR >80%  <90%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0765,
+   "now": 0.072
+  },
+  {
+   "brand": "Bank First",
+   "product": "Premier Package Home Loan Investment 4 year fixed LVR >80%  <90%",
+   "kind": "lending",
+   "term": "P48M",
+   "was": 0.0765,
+   "now": 0.072
+  },
+  {
+   "brand": "Bank First",
+   "product": "Complete Home Loan Investment 5 year fixed LVR >90%",
+   "kind": "lending",
+   "term": "P60M",
+   "was": 0.0775,
+   "now": 0.073
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Defence Bank",
+    "product": "Salute Account",
+    "rate": 0.06
+   }
+  ]
+ }
+}
