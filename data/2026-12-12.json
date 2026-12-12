@@ -1,0 +1,185 @@
+{
+ "date": "2026-12-12",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-12T10:22:01.452Z",
+  "finished": "2026-12-12T10:34:12.788Z",
+  "brands": "253/304",
+  "products": 4673,
+  "opened": 14,
+  "closed": 13,
+  "failures": 54
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4980,
+  "rates_open": 34204,
+  "deposit": 7070,
+  "lending": 27134
+ },
+ "moves": [
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0629,
+   "now": 0.0639
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0669,
+   "now": 0.0679
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0684,
+   "now": 0.0694
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0669,
+   "now": 0.0679
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0634,
+   "now": 0.0644
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0659,
+   "now": 0.0649
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0659,
+   "now": 0.0669
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   },
+   {
+    "brand": "Suncorp Bank",
+    "product": "Term Deposit",
+    "rate": 0.0575
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Great Southern Bank",
+    "product": "Youth eSaver",
+    "rate": 0.06
+   }
+  ]
+ }
+}
