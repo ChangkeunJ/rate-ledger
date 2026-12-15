@@ -1,345 +1,345 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-14T08:49:36.527Z",
-  "finished": "2026-12-14T08:58:55.881Z",
-  "brands": "253/303",
-  "products": 4748,
-  "opened": 48,
-  "closed": 48,
+  "started": "2026-12-15T14:52:16.227Z",
+  "finished": "2026-12-15T15:01:12.691Z",
+  "brands": "252/303",
+  "products": 4683,
+  "opened": 295,
+  "closed": 221,
   "failures": 52
  },
  "totals": {
   "brands": 309,
-  "products": 4981,
-  "rates_open": 34209,
-  "deposit": 7074,
-  "lending": 27135
+  "products": 4982,
+  "rates_open": 34206,
+  "deposit": 7068,
+  "lending": 27138
  },
  "moves": [
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Offset Home Loan",
+   "brand": "First Option Bank",
+   "product": "Bills Account",
    "kind": "lending",
    "term": null,
-   "was": 0.0784,
-   "now": 0.0719
+   "was": 0.1399,
+   "now": 0.0999
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Offset Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0784,
-   "now": 0.0719
+   "was": 0.02625,
+   "now": 0.03525
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Offset Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0784,
-   "now": 0.0719
+   "was": 0.02625,
+   "now": 0.03525
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Offset Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0719,
-   "now": 0.0694
+   "was": 0.03625,
+   "now": 0.04525
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Offset Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0719,
-   "now": 0.0694
+   "was": 0.04625,
+   "now": 0.05525
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Offset Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0709,
-   "now": 0.0684
+   "was": 0.03625,
+   "now": 0.04525
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Basic Home Loan",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0704,
-   "now": 0.0679
+   "was": 0.04625,
+   "now": 0.05525
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0714,
-   "now": 0.0689
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.051,
+   "now": 0.044
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0719,
-   "now": 0.0694
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.051,
+   "now": 0.044
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0709,
-   "now": 0.0684
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0709,
-   "now": 0.0684
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0704,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0714,
-   "now": 0.0689
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0714,
-   "now": 0.0689
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0704,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan (Retail)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0708,
-   "now": 0.0688
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.049,
+   "now": 0.051
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Business)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.049,
+   "now": 0.051
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "AFG Home Loans Alpha",
-   "product": "AFG Alpha Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Express Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0679,
-   "now": 0.0659
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.049,
+   "now": 0.051
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0708,
-   "now": 0.0688
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Business)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0485,
+   "now": 0.0505
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Business)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0485,
+   "now": 0.0505
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P9M",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Connective Select",
-   "product": "Connective Select Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0485,
+   "now": 0.0505
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Business)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.048,
+   "now": 0.05
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Basic Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P1Y",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P1Y",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Aussie Elevate",
-   "product": "Aussie Elevate Offset Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0505,
+   "now": 0.0525
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0684,
-   "now": 0.0669
+   "brand": "Rabobank",
+   "product": "Rural Term Deposit",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0505,
+   "now": 0.0525
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Easy Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0684,
-   "now": 0.0669
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.053
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan (Retail)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0684,
-   "now": 0.0669
+   "brand": "Rabobank",
+   "product": "Rural Term Deposit",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0505,
+   "now": 0.0525
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Complete Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0714,
-   "now": 0.0699
+   "brand": "Rabobank",
+   "product": "Rural Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0525,
+   "now": 0.0545
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0689,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P1Y",
+   "was": 0.05,
+   "now": 0.052
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Easy Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0679,
-   "now": 0.0664
+   "brand": "Rabobank",
+   "product": "Rural Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0525,
+   "now": 0.0545
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan (Retail)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0689,
-   "now": 0.0674
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.053
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan (Retail)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0689,
-   "now": 0.0678
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Business)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0485,
+   "now": 0.0505
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Non-Individual Residential Investment Loan (NIRIL)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0719,
-   "now": 0.0708
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0505,
+   "now": 0.0525
   },
   {
-   "brand": "Bendigo Bank",
-   "product": "Bendigo Flex Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0689,
-   "now": 0.0678
+   "brand": "Rabobank",
+   "product": "Online Term Deposit (Trust)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.048,
+   "now": 0.05
   }
  ],
  "best": {
@@ -355,14 +355,14 @@
     "rate": 0.058
    },
    {
-    "brand": "Suncorp Bank",
-    "product": "Term Deposit",
-    "rate": 0.0575
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Business Term Deposit",
+    "rate": 0.058
    },
    {
-    "brand": "Suncorp Bank",
-    "product": "Term Deposit",
-    "rate": 0.0575
+    "brand": "AMP Bank GO",
+    "product": " AMP Bank GO 12 Month Term Deposit",
+    "rate": 0.058
    },
    {
     "brand": "Suncorp Bank",
@@ -382,13 +382,13 @@
     "rate": 0.065
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
     "rate": 0.062
    },
    {
