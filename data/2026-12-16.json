@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-16",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-16T09:02:13.754Z",
+  "finished": "2026-12-16T09:11:51.084Z",
+  "brands": "256/303",
+  "products": 4910,
+  "opened": 175,
+  "closed": 68,
+  "failures": 48
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4984,
+  "rates_open": 34207,
+  "deposit": 7068,
+  "lending": 27139
+ },
+ "moves": [
+  {
+   "brand": "First Option Bank",
+   "product": "Bills Account",
+   "kind": "lending",
+   "term": null,
+   "was": 0.1399,
+   "now": 0.0999
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03625,
+   "now": 0.04525
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04625,
+   "now": 0.05525
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03625,
+   "now": 0.04525
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04625,
+   "now": 0.05525
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.02625,
+   "now": 0.03525
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.02625,
+   "now": 0.03525
+  },
+  {
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.051,
+   "now": 0.044
+  },
+  {
+   "brand": "Maitland Mutual Limited",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.051,
+   "now": 0.044
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO P&I",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0649
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO P&I",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0684,
+   "now": 0.0639
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed INV P&I",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0704,
+   "now": 0.0664
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO IO",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0704,
+   "now": 0.0664
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO P&I",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0679,
+   "now": 0.0644
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed INV P&I",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0689,
+   "now": 0.0654
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO P&I",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0739,
+   "now": 0.0704
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO IO",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0689,
+   "now": 0.0659
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed INV IO",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0679
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "MORTGAGE BUSINESS LOAN",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0869,
+   "now": 0.0894
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed INV IO",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0669
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO P&I",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0724,
+   "now": 0.0699
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed INV P&I",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0684,
+   "now": 0.0659
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0485,
+   "now": 0.051
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
+  },
+  {
+   "brand": "Rabobank",
+   "product": "Rabobank Farm Management Deposit (Fixed rate)",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0425,
+   "now": 0.045
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Premier Investor Low Rate",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0709,
+   "now": 0.0689
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Ultimate Essentials DHOAS Construction (OO)",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0724,
+   "now": 0.0704
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Premier Investor Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0714,
+   "now": 0.0694
+  },
+  {
+   "brand": "Ubank",
+   "product": "Flex - Fixed OO IO",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0684,
+   "now": 0.0664
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Ultimate Essentials DHOAS",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0724,
+   "now": 0.0704
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Premier Low Rate",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0699,
+   "now": 0.0679
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "DHOAS Premier Low Rate",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0694,
+   "now": 0.0674
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Ultimate Essentials Investor Variable",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0719
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "DHOAS Premier Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0699,
+   "now": 0.0679
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Premier Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0704,
+   "now": 0.0684
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Ultimate Essentials I/O",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0739,
+   "now": 0.0719
+  },
+  {
+   "brand": "Defence Bank",
+   "product": "Ultimate Essentials Variable",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0729,
+   "now": 0.0709
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": " AMP Bank GO 12 Month Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Business Term Deposit",
+    "rate": 0.058
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "RACQ Bank",
+    "product": "Bonus Saver Account",
+    "rate": 0.06
+   }
+  ]
+ }
+}
