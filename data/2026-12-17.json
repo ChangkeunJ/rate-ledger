@@ -5,17 +5,17 @@
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-17T01:13:21.136Z",
-  "finished": "2026-12-17T01:24:56.769Z",
-  "brands": "256/303",
-  "products": 4909,
-  "opened": 33,
-  "closed": 33,
+  "started": "2026-12-17T23:16:29.444Z",
+  "finished": "2026-12-17T23:28:25.332Z",
+  "brands": "255/303",
+  "products": 4898,
+  "opened": 137,
+  "closed": 137,
   "failures": 49
  },
  "totals": {
   "brands": 309,
-  "products": 4983,
+  "products": 4984,
   "rates_open": 34207,
   "deposit": 7068,
   "lending": 27139
@@ -26,182 +26,206 @@
    "product": "Bills Account",
    "kind": "lending",
    "term": null,
+   "was": 0.1399,
+   "now": 0.0999
+  },
+  {
+   "brand": "First Option Bank",
+   "product": "Bills Account",
+   "kind": "lending",
+   "term": null,
    "was": 0.0999,
    "now": 0.1399
   },
   {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
+   "brand": "Geelong Bank",
+   "product": "Online Saver Account",
    "kind": "deposit",
    "term": null,
-   "was": 0.05525,
-   "now": 0.04825
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "deposit",
-   "term": null,
-   "was": 0.05525,
-   "now": 0.04825
+   "was": 0.02,
+   "now": 0.0375
   },
   {
    "brand": "CommBank",
    "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.03525,
-   "now": 0.02825
+   "was": 0.04825,
+   "now": 0.05625
   },
   {
    "brand": "CommBank",
    "product": "Foreign Currency Account (Retail)",
    "kind": "deposit",
    "term": null,
-   "was": 0.04525,
-   "now": 0.03825
+   "was": 0.03825,
+   "now": 0.04625
   },
   {
    "brand": "CommBank",
    "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.04525,
-   "now": 0.03825
+   "was": 0.03825,
+   "now": 0.04625
   },
   {
    "brand": "CommBank",
    "product": "Foreign Currency Account (Business)",
    "kind": "deposit",
    "term": null,
-   "was": 0.03525,
-   "now": 0.02825
+   "was": 0.02825,
+   "now": 0.03625
   },
   {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO P&I",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0699,
-   "now": 0.0649
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO P&I",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0684,
-   "now": 0.0639
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed INV P&I",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0704,
-   "now": 0.0664
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO IO",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0704,
-   "now": 0.0664
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed INV P&I",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0689,
-   "now": 0.0654
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO P&I",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0679,
-   "now": 0.0644
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO P&I",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0739,
-   "now": 0.0704
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed INV IO",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0709,
-   "now": 0.0679
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO IO",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0689,
-   "now": 0.0659
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed INV IO",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0694,
-   "now": 0.0669
-  },
-  {
-   "brand": "First Option Bank",
-   "product": "MORTGAGE BUSINESS LOAN",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0869,
-   "now": 0.0894
+   "was": 0.02825,
+   "now": 0.03625
   },
   {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO P&I",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0724,
-   "now": 0.0699
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04825,
+   "now": 0.05625
   },
   {
-   "brand": "Ubank",
-   "product": "Flex - Fixed INV P&I",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0684,
-   "now": 0.0659
-  },
-  {
-   "brand": "Gateway Bank",
-   "product": "Term Deposit 3 Months",
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
    "kind": "deposit",
    "term": "P3M",
-   "was": 0.0525,
-   "now": 0.0545
+   "was": 0.048,
+   "now": 0.055
   },
   {
-   "brand": "Gateway Bank",
-   "product": "Package TD 12 Months",
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
    "kind": "deposit",
-   "term": "P12M",
-   "was": 0.0565,
-   "now": 0.0585
+   "term": "P3M",
+   "was": 0.048,
+   "now": 0.055
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.048,
+   "now": 0.055
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03525,
+   "now": 0.02825
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05525,
+   "now": 0.04825
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03525,
+   "now": 0.02825
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04525,
+   "now": 0.03825
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05525,
+   "now": 0.04825
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04525,
+   "now": 0.03825
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.055,
+   "now": 0.052
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.055,
+   "now": 0.052
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.055,
+   "now": 0.052
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0525,
+   "now": 0.055
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0525,
+   "now": 0.055
+  },
+  {
+   "brand": "Suncorp Bank",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0525,
+   "now": 0.055
   },
   {
    "brand": "Gateway Bank",
-   "product": "Package TD 9 Months",
+   "product": "Term Deposit 9 Months",
    "kind": "deposit",
    "term": "P9M",
+   "was": 0.0545,
+   "now": 0.0565
+  },
+  {
+   "brand": "Gateway Bank",
+   "product": "Term Deposit 12 Months",
+   "kind": "deposit",
+   "term": "P12M",
    "was": 0.0555,
    "now": 0.0575
   },
@@ -215,115 +239,51 @@
   },
   {
    "brand": "Gateway Bank",
-   "product": "Term Deposit 12 Months",
+   "product": "Package TD 9 Months",
    "kind": "deposit",
-   "term": "P12M",
+   "term": "P9M",
    "was": 0.0555,
    "now": 0.0575
   },
   {
    "brand": "Gateway Bank",
-   "product": "Term Deposit 9 Months",
+   "product": "Package TD 12 Months",
    "kind": "deposit",
-   "term": "P9M",
-   "was": 0.0545,
-   "now": 0.0565
+   "term": "P12M",
+   "was": 0.0565,
+   "now": 0.0585
   },
   {
-   "brand": "Defence Bank",
-   "product": "Premier Investor Low Rate",
-   "kind": "lending",
+   "brand": "Gateway Bank",
+   "product": "Term Deposit 3 Months",
+   "kind": "deposit",
+   "term": "P3M",
+   "was": 0.0525,
+   "now": 0.0545
+  },
+  {
+   "brand": "Credit Union SA",
+   "product": "Term Deposit",
+   "kind": "deposit",
+   "term": "P5M",
+   "was": 0.0555,
+   "now": 0.057
+  },
+  {
+   "brand": "Geelong Bank",
+   "product": "Superfund Maximiser",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0709,
-   "now": 0.0689
+   "was": 0.047,
+   "now": 0.0485
   },
   {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials Variable",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0729,
-   "now": 0.0709
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Premier Investor Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0714,
-   "now": 0.0694
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Premier Low Rate",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials DHOAS Construction (OO)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0724,
-   "now": 0.0704
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "DHOAS Premier Low Rate",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0694,
-   "now": 0.0674
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials Investor Variable",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0739,
-   "now": 0.0719
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials DHOAS",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0724,
-   "now": 0.0704
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "DHOAS Premier Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0699,
-   "now": 0.0679
-  },
-  {
-   "brand": "Ubank",
-   "product": "Flex - Fixed OO IO",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0684,
-   "now": 0.0664
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Ultimate Essentials I/O",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0739,
-   "now": 0.0719
-  },
-  {
-   "brand": "Defence Bank",
-   "product": "Premier Home Loan",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0704,
-   "now": 0.0684
+   "brand": "Gateway Bank",
+   "product": "Term Deposit 6 Months",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.0555,
+   "now": 0.057
   },
   {
    "brand": "Gateway Bank",
@@ -334,39 +294,79 @@
    "now": 0.058
   },
   {
-   "brand": "Gateway Bank",
-   "product": "Term Deposit 6 Months",
-   "kind": "deposit",
-   "term": "P6M",
-   "was": 0.0555,
-   "now": 0.057
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0659,
+   "now": 0.0649
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0679,
+   "now": 0.0689
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0644,
+   "now": 0.0654
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0659,
+   "now": 0.0669
   }
  ],
  "best": {
   "term_deposit_1y": [
-   {
-    "brand": "Gateway Bank",
-    "product": "Package TD 12 Months",
-    "rate": 0.0585
-   },
    {
     "brand": "People First and Heritage Bank",
     "product": "Term Deposit",
     "rate": 0.0585
    },
    {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Business Term Deposit",
-    "rate": 0.058
+    "brand": "Gateway Bank",
+    "product": "Package TD 12 Months",
+    "rate": 0.0585
    },
    {
     "brand": "AMP Bank GO",
-    "product": " AMP Bank GO 12 Month Term Deposit",
+    "product": "AMP Bank GO 12 Month Term Deposit",
     "rate": 0.058
    },
    {
     "brand": "Unity Bank",
     "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
     "rate": 0.058
    }
   ],
@@ -382,18 +382,18 @@
     "rate": 0.065
    },
    {
-    "brand": "Bank of Queensland Limited",
-    "product": "Future Saver Account",
-    "rate": 0.062
-   },
-   {
     "brand": "Newcastle Permanent",
     "product": "Smart Saver Account (under 25)",
     "rate": 0.062
    },
    {
-    "brand": "Great Southern Bank",
-    "product": "Youth eSaver",
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "RACQ Bank",
+    "product": "Bonus Saver Account",
     "rate": 0.06
    }
   ]
