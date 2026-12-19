@@ -1,0 +1,401 @@
+{
+ "date": "2026-12-19",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2026-12-19T22:40:04.643Z",
+  "finished": "2026-12-19T22:53:21.815Z",
+  "brands": "254/303",
+  "products": 4849,
+  "opened": 14,
+  "closed": 14,
+  "failures": 50
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4978,
+  "rates_open": 34161,
+  "deposit": 7055,
+  "lending": 27106
+ },
+ "moves": [
+  {
+   "brand": "loans.com.au",
+   "product": "Secured Fixed Car Loan (Private Sale)",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.0749,
+   "now": 0.1614
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04625,
+   "now": 0.03425
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05625,
+   "now": 0.04425
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03625,
+   "now": 0.02425
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.04625,
+   "now": 0.03425
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.05625,
+   "now": 0.04425
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.03625,
+   "now": 0.02425
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0692,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0702,
+   "now": 0.0664
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0692,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Defence Force Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0682,
+   "now": 0.0644
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0692,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0704,
+   "now": 0.0669
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0694,
+   "now": 0.0659
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Defence Force Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0684,
+   "now": 0.0649
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0717,
+   "now": 0.0684
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0697,
+   "now": 0.0664
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0707,
+   "now": 0.0674
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0707,
+   "now": 0.0674
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0697,
+   "now": 0.0664
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0707,
+   "now": 0.0674
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0707,
+   "now": 0.0674
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0697,
+   "now": 0.0664
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0669
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0684,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0694,
+   "now": 0.0664
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0684,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0684,
+   "now": 0.0654
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0679
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0679
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0679
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0709,
+   "now": 0.0679
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0669
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0699,
+   "now": 0.0669
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0719,
+   "now": 0.0689
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0717,
+   "now": 0.0689
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0707,
+   "now": 0.0679
+  },
+  {
+   "brand": "NATIONAL AUSTRALIA BANK",
+   "product": "NAB Tailored Home Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0707,
+   "now": 0.0679
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Gateway Bank",
+    "product": "Package TD 12 Months",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.058
+   },
+   {
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Business Term Deposit",
+    "rate": 0.058
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "RACQ Bank",
+    "product": "Bonus Saver Account",
+    "rate": 0.06
+   }
+  ]
+ }
+}
