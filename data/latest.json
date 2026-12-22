@@ -1,201 +1,345 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-22",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-20T22:57:49.322Z",
-  "finished": "2026-12-20T23:07:40.551Z",
+  "started": "2026-12-22T01:56:06.737Z",
+  "finished": "2026-12-22T02:07:28.712Z",
   "brands": "254/303",
-  "products": 4848,
-  "opened": 22,
-  "closed": 38,
-  "failures": 51
+  "products": 4837,
+  "opened": 51,
+  "closed": 49,
+  "failures": 50
  },
  "totals": {
   "brands": 309,
-  "products": 4977,
-  "rates_open": 34143,
-  "deposit": 7054,
-  "lending": 27089
+  "products": 4966,
+  "rates_open": 34135,
+  "deposit": 7055,
+  "lending": 27080
  },
  "moves": [
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0655
+   "brand": "ANZ",
+   "product": "ANZ Advance Notice Term Deposit",
+   "kind": "deposit",
+   "term": "P36M",
+   "was": 0.0451,
+   "now": 0.0393
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0674,
-   "now": 0.069
+   "was": 0.02425,
+   "now": 0.02825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0664,
-   "now": 0.068
+   "was": 0.03425,
+   "now": 0.03825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0679,
-   "now": 0.0695
+   "was": 0.04425,
+   "now": 0.04825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0659,
-   "now": 0.0675
+   "was": 0.04425,
+   "now": 0.04825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0674,
-   "now": 0.069
+   "was": 0.03425,
+   "now": 0.03825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
    "term": null,
-   "was": 0.0644,
-   "now": 0.066
+   "was": 0.02425,
+   "now": 0.02825
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Basic Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0639,
-   "now": 0.0655
+   "brand": "ANZ",
+   "product": "ANZ Advance Notice Term Deposit",
+   "kind": "deposit",
+   "term": "P24M",
+   "was": 0.0489,
+   "now": 0.0451
   },
   {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0664,
-   "now": 0.068
-  },
-  {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0679,
-   "now": 0.0695
-  },
-  {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0659,
-   "now": 0.0675
-  },
-  {
-   "brand": "BNK Bank (Goldfields Money/BCHL)",
-   "product": "Gold Prime Residential Special Home Loans",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0644,
-   "now": 0.066
-  },
-  {
-   "brand": "Heartland",
-   "product": "Term Deposit",
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
    "kind": "deposit",
    "term": "P6M",
-   "was": 0.057,
-   "now": 0.0585
+   "was": 0.05,
+   "now": 0.053
   },
   {
-   "brand": "Heartland",
-   "product": "Term Deposit - Business",
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
    "kind": "deposit",
    "term": "P6M",
-   "was": 0.0565,
-   "now": 0.058
+   "was": 0.052,
+   "now": 0.055
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0649,
-   "now": 0.0659
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.052,
+   "now": 0.055
   },
   {
-   "brand": "MoveBank",
-   "product": "Investor P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0689,
-   "now": 0.0679
+   "brand": "Coastline Bank",
+   "product": "I21 Term Deposit 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.053
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.054
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I21 Term Deposit 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.054
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.052,
+   "now": 0.055
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.054
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.051,
+   "now": 0.054
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I21 Term Deposit 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.049,
+   "now": 0.052
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.053
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I50 Gold Mbr Ftd 6 Mths",
+   "kind": "deposit",
+   "term": "P6M",
+   "was": 0.05,
+   "now": 0.053
   },
   {
    "brand": "MoveBank",
    "product": "Owner Occupier IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0669,
-   "now": 0.0659
+   "was": 0.0659,
+   "now": 0.0669
   },
   {
    "brand": "MoveBank",
-   "product": "Owner Occupier IO No Offset Mortgage",
+   "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0629,
-   "now": 0.0639
+   "was": 0.0679,
+   "now": 0.0689
   },
   {
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": "P5Y",
-   "was": 0.0699,
-   "now": 0.0709
+   "was": 0.0709,
+   "now": 0.0699
   },
   {
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0669,
-   "now": 0.0679
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0669,
-   "now": 0.0679
+   "term": null,
+   "was": 0.0674,
+   "now": 0.0664
   },
   {
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": "P1Y",
-   "was": 0.0684,
-   "now": 0.0694
+   "was": 0.0694,
+   "now": 0.0684
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0659,
+   "now": 0.0669
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0634,
+   "now": 0.0644
+  },
+  {
+   "brand": "ANZ",
+   "product": "ANZ Advance Notice Term Deposit",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.0518,
+   "now": 0.0508
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0634,
+   "now": 0.0644
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.053,
+   "now": 0.052
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.053,
+   "now": 0.052
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.053,
+   "now": 0.052
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.052,
+   "now": 0.051
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.052,
+   "now": 0.051
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.052,
+   "now": 0.051
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.053
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.053
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "I51 Gold Mbr Ftd 12 Mths",
+   "kind": "deposit",
+   "term": "P12M",
+   "was": 0.054,
+   "now": 0.053
+  },
+  {
+   "brand": "Coastline Bank",
+   "product": "Classic Home Loan",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0664,
+   "now": 0.0654
   }
  ],
  "best": {
@@ -211,18 +355,18 @@
     "rate": 0.0585
    },
    {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Business Term Deposit",
-    "rate": 0.058
-   },
-   {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Term Deposit",
+    "brand": "Unity Bank",
+    "product": "Term Deposit",
     "rate": 0.058
    },
    {
     "brand": "Southern Cross Credit Union",
     "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
     "rate": 0.058
    }
   ],
@@ -238,18 +382,18 @@
     "rate": 0.065
    },
    {
-    "brand": "Newcastle Permanent",
-    "product": "Smart Saver Account (under 25)",
-    "rate": 0.062
-   },
-   {
     "brand": "Bank of Queensland Limited",
     "product": "Future Saver Account",
     "rate": 0.062
    },
    {
-    "brand": "Defence Bank",
-    "product": "Salute Account",
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "RACQ Bank",
+    "product": "Bonus Saver Account",
     "rate": 0.06
    }
   ]
