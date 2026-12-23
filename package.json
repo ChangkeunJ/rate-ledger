@@ -37,6 +37,6 @@
     "@vitejs/plugin-react": "^6.1.2",
     "typescript": "^5.7.2",
     "vite": "^8.4.5",
-    "wrangler": "^4.156.2"
+    "wrangler": "^4.176.0"
   }
 }
