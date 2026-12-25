@@ -1,24 +1,24 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "cash_rate": {
   "target": 0.0485,
   "since": "2026-11-04"
  },
  "run": {
-  "started": "2026-12-24T23:51:26.064Z",
-  "finished": "2026-12-24T23:59:35.092Z",
+  "started": "2026-12-25T23:38:17.416Z",
+  "finished": "2026-12-25T23:48:19.449Z",
   "brands": "205/303",
-  "products": 4049,
-  "opened": 41,
-  "closed": 41,
+  "products": 4088,
+  "opened": 16,
+  "closed": 12,
   "failures": 99
  },
  "totals": {
   "brands": 309,
-  "products": 4962,
-  "rates_open": 34137,
+  "products": 4966,
+  "rates_open": 34141,
   "deposit": 7055,
-  "lending": 27082
+  "lending": 27086
  },
  "moves": [
   {
@@ -71,25 +71,105 @@
   },
   {
    "brand": "MoveBank",
-   "product": "Investor IO No Offset Mortgage",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0679,
-   "now": 0.0669
-  },
-  {
-   "brand": "MoveBank",
    "product": "Investor P&I No Offset Mortgage",
    "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0659,
-   "now": 0.0649
+   "term": "P5Y",
+   "was": 0.0689,
+   "now": 0.0679
   },
   {
    "brand": "MoveBank",
    "product": "Investor P&I No Offset Mortgage",
    "kind": "lending",
    "term": "P1Y",
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0669,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0659,
+   "now": 0.0649
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0649,
+   "now": 0.0659
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0639,
+   "now": 0.0629
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0679,
+   "now": 0.0689
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0664,
+   "now": 0.0674
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0694,
+   "now": 0.0684
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0644,
+   "now": 0.0654
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Owner Occupier P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
    "was": 0.0674,
    "now": 0.0664
   },
@@ -108,6 +188,22 @@
    "term": "P5Y",
    "was": 0.0679,
    "now": 0.0689
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P1Y",
+   "was": 0.0674,
+   "now": 0.0664
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor P&I No Offset Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0659,
+   "now": 0.0649
   },
   {
    "brand": "MoveBank",
@@ -137,6 +233,14 @@
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0679,
+   "now": 0.0669
+  },
+  {
+   "brand": "MoveBank",
+   "product": "Investor IO No Offset Mortgage",
+   "kind": "lending",
    "term": "P5Y",
    "was": 0.0699,
    "now": 0.0709
@@ -146,24 +250,16 @@
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0689,
-   "now": 0.0679
+   "was": 0.0674,
+   "now": 0.0664
   },
   {
    "brand": "MoveBank",
    "product": "Investor IO No Offset Mortgage",
    "kind": "lending",
    "term": null,
-   "was": 0.0674,
-   "now": 0.0664
-  },
-  {
-   "brand": "MoveBank",
-   "product": "Owner Occupier P&I No Offset Mortgage",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0674,
-   "now": 0.0664
+   "was": 0.0689,
+   "now": 0.0679
   },
   {
    "brand": "MoveBank",
@@ -193,22 +289,6 @@
    "brand": "Judo Bank",
    "product": "Home Loan",
    "kind": "lending",
-   "term": "P4Y",
-   "was": 0.0904,
-   "now": 0.0908
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P5Y",
-   "was": 0.0906,
-   "now": 0.091
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
    "term": "P5Y",
    "was": 0.0906,
    "now": 0.091
@@ -233,6 +313,14 @@
    "brand": "Judo Bank",
    "product": "Home Loan",
    "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0904,
+   "now": 0.0908
+  },
+  {
+   "brand": "Judo Bank",
+   "product": "Home Loan",
+   "kind": "lending",
    "term": "P5Y",
    "was": 0.0906,
    "now": 0.091
@@ -241,33 +329,9 @@
    "brand": "Judo Bank",
    "product": "Home Loan",
    "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0888,
-   "now": 0.0891
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0888,
-   "now": 0.0891
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0888,
-   "now": 0.0891
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Retail)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0895,
-   "now": 0.0892
+   "term": "P5Y",
+   "was": 0.0906,
+   "now": 0.091
   },
   {
    "brand": "Judo Bank",
@@ -276,92 +340,28 @@
    "term": "P1Y",
    "was": 0.0929,
    "now": 0.0932
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0929,
-   "now": 0.0932
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0929,
-   "now": 0.0932
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0905,
-   "now": 0.0908
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0905,
-   "now": 0.0908
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P3Y",
-   "was": 0.0888,
-   "now": 0.0891
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P1Y",
-   "was": 0.0929,
-   "now": 0.0932
-  },
-  {
-   "brand": "CommBank",
-   "product": "Foreign Currency Account (Business)",
-   "kind": "lending",
-   "term": null,
-   "was": 0.0895,
-   "now": 0.0892
-  },
-  {
-   "brand": "Judo Bank",
-   "product": "Home Loan",
-   "kind": "lending",
-   "term": "P2Y",
-   "was": 0.0905,
-   "now": 0.0908
   }
  ],
  "best": {
   "term_deposit_1y": [
-   {
-    "brand": "People First and Heritage Bank",
-    "product": "Term Deposit",
-    "rate": 0.0585
-   },
    {
     "brand": "Gateway Bank",
     "product": "Package TD 12 Months",
     "rate": 0.0585
    },
    {
-    "brand": "AMP Bank GO",
-    "product": "AMP Bank GO 12 Month Business Term Deposit",
-    "rate": 0.058
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
    },
    {
     "brand": "Southern Cross Credit Union",
     "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
     "rate": 0.058
    },
    {
