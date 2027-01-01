@@ -1,0 +1,401 @@
+{
+ "date": "2027-01-01",
+ "cash_rate": {
+  "target": 0.0485,
+  "since": "2026-11-04"
+ },
+ "run": {
+  "started": "2027-01-01T01:01:34.525Z",
+  "finished": "2027-01-01T01:12:05.471Z",
+  "brands": "194/303",
+  "products": 3540,
+  "opened": 316,
+  "closed": 276,
+  "failures": 110
+ },
+ "totals": {
+  "brands": 309,
+  "products": 4969,
+  "rates_open": 34142,
+  "deposit": 7054,
+  "lending": 27088
+ },
+ "moves": [
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.01325,
+   "now": 0.00725
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.01325,
+   "now": 0.00725
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.00325,
+   "now": -0.00275
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.00325,
+   "now": -0.00275
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Business)",
+   "kind": "deposit",
+   "term": null,
+   "was": -0.00675,
+   "now": -0.01275
+  },
+  {
+   "brand": "CommBank",
+   "product": "Foreign Currency Account (Retail)",
+   "kind": "deposit",
+   "term": null,
+   "was": -0.00675,
+   "now": -0.01275
+  },
+  {
+   "brand": "CommFCU",
+   "product": "LOW RATE CREDIT CARD",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0999,
+   "now": 0.1049
+  },
+  {
+   "brand": "CommFCU",
+   "product": "LOW RATE CREDIT CARD",
+   "kind": "lending",
+   "term": null,
+   "was": 0.0999,
+   "now": 0.1049
+  },
+  {
+   "brand": "Health Professionals Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Teachers Mutual Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "UniBank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Firefighters Mutual Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Australian Mutual Bank LTD",
+   "product": "Momentum Saver account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Teachers Mutual Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Health Professionals Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Firefighters Mutual Bank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "UniBank",
+   "product": "MOMENTUM SAVER",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Australian Mutual Bank LTD",
+   "product": "Momentum Saver account",
+   "kind": "deposit",
+   "term": null,
+   "was": 0.054,
+   "now": 0.0565
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.1084,
+   "now": 0.1069
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P6Y",
+   "was": 0.0914,
+   "now": 0.0899
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P6Y",
+   "was": 0.0914,
+   "now": 0.0899
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P6Y",
+   "was": 0.1084,
+   "now": 0.1069
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.1084,
+   "now": 0.1069
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.0914,
+   "now": 0.0899
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.0914,
+   "now": 0.0899
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P7Y",
+   "was": 0.0914,
+   "now": 0.0899
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Polestar Finance",
+   "product": "Polestar Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Omoda Jaecoo Financial Services",
+   "product": "Omoda Jaecoo Financial Services - Consumer Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Chery Motor Finance",
+   "product": "Chery Motor Finance - Consumer Loan",
+   "kind": "lending",
+   "term": "P4Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Omoda Jaecoo Financial Services",
+   "product": "Omoda Jaecoo Financial Services - Consumer Loan",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0984,
+   "now": 0.0969
+  },
+  {
+   "brand": "Omoda Jaecoo Financial Services",
+   "product": "Omoda Jaecoo Financial Services - Consumer Loan",
+   "kind": "lending",
+   "term": "P2Y",
+   "was": 0.1084,
+   "now": 0.1069
+  },
+  {
+   "brand": "Omoda Jaecoo Financial Services",
+   "product": "Omoda Jaecoo Financial Services - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P5Y",
+   "was": 0.0814,
+   "now": 0.0799
+  },
+  {
+   "brand": "Omoda Jaecoo Financial Services",
+   "product": "Omoda Jaecoo Financial Services - Chattel Mortgage",
+   "kind": "lending",
+   "term": "P3Y",
+   "was": 0.0814,
+   "now": 0.0799
+  }
+ ],
+ "best": {
+  "term_deposit_1y": [
+   {
+    "brand": "Gateway Bank",
+    "product": "Package TD 12 Months",
+    "rate": 0.0585
+   },
+   {
+    "brand": "People First and Heritage Bank",
+    "product": "Term Deposit",
+    "rate": 0.0585
+   },
+   {
+    "brand": "Southern Cross Credit Union",
+    "product": "BUSINESS TERM DEPOSIT",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Term Deposit",
+    "rate": 0.058
+   },
+   {
+    "brand": "AMP Bank GO",
+    "product": "AMP Bank GO 12 Month Business Term Deposit",
+    "rate": 0.058
+   }
+  ],
+  "savings": [
+   {
+    "brand": "Bankwest",
+    "product": "Bankwest Easy Saver",
+    "rate": 0.115
+   },
+   {
+    "brand": "Revolut",
+    "product": "Revolut Instant Access Savings",
+    "rate": 0.065
+   },
+   {
+    "brand": "Newcastle Permanent",
+    "product": "Smart Saver Account (under 25)",
+    "rate": 0.062
+   },
+   {
+    "brand": "Bank of Queensland Limited",
+    "product": "Future Saver Account",
+    "rate": 0.062
+   },
+   {
+    "brand": "Defence Bank",
+    "product": "Salute Account",
+    "rate": 0.06
+   }
+  ]
+ }
+}
